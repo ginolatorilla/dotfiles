@@ -79,8 +79,8 @@ Zellij.app is the Terminal and the Multiplexer in one program (see
   press `Ctrl+Space w` (session manager).
 - `Cmd+W` closes the window and detaches the session. The session continues
   to run. To end a session, press `Ctrl+Space q`.
-- The theme follows the macOS appearance. zjstatus runs
-  `~/.config/zellij/follow-appearance.sh` every 5 seconds in each session.
+- The theme does not follow the macOS appearance. See
+  [Known limitations](#known-limitations).
 - The Ghostty Dotfile is Archived. chezmoi still places it, so Ghostty works
   as a fallback where it is installed. Setup does not install Ghostty.
 
@@ -220,9 +220,9 @@ Machine and installs no Package. It needs `git` and chezmoi.
 
 ### The Zellij terminal does not read the macOS appearance
 
-Zellij.app opens each window with the dark theme. In light mode,
-`follow-appearance.sh` changes the session to the light theme in 5 seconds
-or less.
+Zellij.app opens each window with the dark theme, and nothing changes the
+theme. To give a session the light theme, press `Ctrl+Space :` and run the
+`SetLightTheme` action.
 
 ### On Linux, Zellij sessions created in Zellij can be dark in light mode
 

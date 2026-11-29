@@ -1,6 +1,6 @@
 # Set the Zellij theme of this session to the macOS appearance: theme_light or
-# theme_dark in config.kdl. zjstatus runs this script every 5 seconds in each
-# session (layouts/main.kdl), with ZELLIJ_SESSION_NAME set.
+# theme_dark in config.kdl. Nothing runs this script automatically. Run it in a
+# Zellij pane, where ZELLIJ_SESSION_NAME is set.
 #
 # The Zellij terminal does not read the macOS appearance, and Zellij asks the
 # Terminal for its appearance only when a client starts. This script covers
