@@ -269,7 +269,8 @@ terminal {
 // Theme to use when the host terminal reports a dark color palette.
 // Requires `theme_light` to also be set; otherwise `theme` is used.
 // The light and dark switch (SetLightTheme, SetDarkTheme) needs both
-// theme_dark and theme_light. In the Zellij terminal, these themes also set
+// theme_dark and theme_light. The Appearance poller (follow-appearance.sh,
+// ADR 0005) uses this switch. In the Zellij terminal, these themes also set
 // the window background and its 16 colors.
 // The bundled pair stays until the theme choice in ADR 0004 is made.
 //
